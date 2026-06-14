@@ -1,0 +1,354 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body{
+    background: #e9c896;
+}
+
+/* NAVBAR */
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 70px 40px;
+
+    position: relative;
+}
+
+/* MENU */
+
+.nav-links{
+    display: flex;
+    list-style: none;
+
+    gap: 60px;
+
+    position: absolute;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: white;
+
+    font-size: 21px;
+
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: #6c4d03;
+}
+
+.active{
+    color: #6c4d03 !important;
+}
+
+/* RIGHT SIDE */
+
+.right-side{
+    position: absolute;
+
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+
+    right: 40px;
+}
+
+/* LOGO */
+
+.logo-img{
+    width: 450px;
+    height: auto;
+
+    position: absolute;
+
+    left: -30px;
+    top: -65px;
+}
+/* Animation */
+@keyframes logoEntry{
+
+    0%{
+        opacity: 0;
+        transform: translateY(-80px);
+    }
+
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* IMAGE SECTION */
+
+.about-image-section{
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+
+    margin-top: 20px;
+}
+
+.about-image-section img{
+    width: 80%;
+}
+
+/* CONTENT */
+
+.about-content{
+    width: 100%;
+
+    padding: 40px 8%;
+}
+
+.content-box{
+    text-align: center;
+
+    border-top: 2px solid black;
+
+    padding: 40px 0;
+}
+
+.content-box h1{
+    font-size: 42px;
+
+    margin-bottom: 25px;
+
+    font-weight: 500;
+}
+
+.content-box p{
+    font-size: 20px;
+
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+
+    color: #111;
+}
+
+/* EXPERIENCE SECTION */
+
+.experience-section{
+    width: 100%;
+
+    background: #e5c08a;
+
+    text-align: center;
+
+    padding: 100px 4%;
+}
+
+.experience-section h4{
+    color: #d8842c;
+
+    letter-spacing: 6px;
+
+    font-size: 20px;
+
+    margin-bottom: 20px;
+}
+
+.experience-section h1{
+    font-size: 65px;
+
+    margin-bottom: 20px;
+
+    color: black;
+}
+
+.line{
+    width: 90px;
+    height: 5px;
+
+    background: #d8842c;
+
+    margin: auto;
+
+    margin-bottom: 70px;
+}
+
+/* CARDS */
+
+.experience-container{
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+}
+
+.experience-card{
+    width: 30%;
+
+    background: white;
+
+    overflow: hidden;
+
+    transition: 0.3s;
+}
+
+.experience-card:hover{
+    transform: translateY(-10px);
+}
+
+.experience-card img{
+    width: 100%;
+    height: 400px;
+
+    object-fit: cover;
+}
+
+.experience-card h2{
+    padding: 25px;
+
+    font-size: 28px;
+
+    color: black;
+}
+/* STAY SECTION */
+
+.stay-section{
+    width: 100%;
+
+    background: #4b2608;
+
+    text-align: center;
+
+    padding-top: 40px;
+}
+
+.stay-section h4{
+    color: #d8842c;
+
+    letter-spacing: 5px;
+
+    font-size: 16px;
+
+    margin-bottom: 15px;
+}
+
+.stay-section h1{
+    color: white;
+
+    font-size: 55px;
+
+    margin-bottom: 15px;
+}
+
+.stay-line{
+    width: 70px;
+    height: 3px;
+
+    background: #d8842c;
+
+    margin: auto;
+
+    margin-bottom: 40px;
+}
+
+/* GRID */
+
+.gallery-grid{
+    display: grid;
+
+    grid-template-columns: repeat(6, 1fr);
+
+    gap: 10px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height: 200px;
+
+    object-fit: cover;
+
+    transition: 0.3s;
+
+    cursor: pointer;
+    display: block;
+}
+
+.gallery-grid img:hover{
+    transform: scale(1.03);
+}
+
+.footer{
+    width: 90%;
+    background: #c89b5e;
+    padding: 60px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    color: rgb(245, 238, 238);
+}
+.contact-footer{
+    background: #0a0a0a;
+    color: white;
+    padding: 30px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-top: 1px solid #fffcfc;
+    border-bottom: 1px solid #dfdbdb;
+}
+
+/* Left Contact */
+.footer-contact{
+    color: white;
+    width: 350px;
+    font-size: 18px;
+    line-height: 2;
+}
+
+.contact-item{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 8px 0;
+}
+
+/* Center Map */
+.footer-map{
+    width: 560px;
+}
+
+.footer-map iframe{
+    width: 100%;
+    height: 250px;
+    border: 0;
+}
+
+/* Right Social */
+.footer-social{
+    width: 180px;
+}
+
+.footer-social h3{
+    color: #edeceb;
+    letter-spacing: 6px;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.social-icons{
+    color: white;
+    display: flex;
+    gap: 30px;
+    font-size: 34px;
+}

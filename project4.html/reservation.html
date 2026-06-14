@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation</title>
+
+    <link rel="stylesheet" href="reserv.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+
+    <!-- Logo -->
+    <img src="/images/logo4.png" alt="" class="logo-img">
+
+    <!-- Menu -->
+    <ul class="nav-links">
+
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="reservation.html" class="active">Booking & Reservation</a></li>
+        <li><a href="contact.html">Contact</a></li>
+
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="reservation-hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+        <p>MORE FLAVOR FOR LESS</p>
+
+        <h1>Reservation</h1>
+
+        <h3>
+            Reserve your table or plan your event with Kitchen King.
+            Enjoy exceptional dining, outdoor catering and expert
+            restaurant consultancy.
+        </h3>
+
+    </div>
+
+</section>
+
+<!-- Reservation Cards -->
+<section class="reservation-boxes">
+
+    <!-- Left Box -->
+    <div class="box">
+
+        <h2>Dinner With Us</h2>
+
+        <p>Monday to Sunday</p>
+
+        <p class="time">9:00 AM – 11:30 PM</p>
+
+        <h3>Location</h3>
+
+        <p class="location-text">
+            55, Ana Sagar, Ajmer, Rajasthan
+        </p>
+
+        <button onclick="openForm()">
+            Make an Online Reservation
+        </button>
+
+    </div>
+
+    <!-- Right Box -->
+    <div class="box">
+
+        <h2>
+            Enquiries & Consultations<br>
+    
+        </h2>
+        <ul class="service-list">
+           <li>Banquet Booking</li>
+            <li>Catering Inquiry</li>
+            <li>Restaurant Consultancy</li>
+        </ul>
+
+        <p class="desc">
+            Planning a celebration, outdoor catering, or need expert
+            restaurant consultancy? Share your details and our team
+            will connect with you.
+        </p>
+
+        <button onclick="window.location.href='enquiry.html'">
+              Enquire Now
+        </button>
+
+    </div>
+
+</section>
+
+<!-- Booking Popup Form -->
+<div class="booking-form" id="bookingForm">
+
+    <div class="form-box">
+
+        <span class="close-btn" onclick="closeForm()">&times;</span>
+
+        <h2>Table Reservation</h2>
+
+        <form id="bookingFormData">
+
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="tel" placeholder="Phone Number" required>
+
+            <input type="date" required>
+
+            <input type="time" required>
+
+            <input type="number" placeholder="No. of Guests" required>
+
+            <button type="submit">whatsapp booking</button>
+            <button type="button" onclick="sendEmail()">
+                Email Booking
+            </button>
+
+
+        </form>
+
+    </div>
+
+</div>
+<form id="enquiryForm">
+
+    <h1>Book Your Event, Catering, or Consultation</h1>
+
+    <label>WHAT ARE YOU INQUIRING ABOUT? *</label>
+
+    <div class="radio-group">
+        <label>
+            <input type="radio" name="enquiry" value="Banquet Booking" required>
+            BANQUET BOOKING
+        </label>
+
+        <label>
+            <input type="radio" name="enquiry" value="Outdoor Catering">
+            OUTDOOR CATERING
+        </label>
+
+        <label>
+            <input type="radio" name="enquiry" value="Restaurant Consultancy">
+            RESTAURANT CONSULTANCY
+        </label>
+    </div>
+
+    <div class="row">
+        <div class="input-box">
+            <label>FIRST NAME *</label>
+            <input type="text" id="fname" required>
+        </div>
+
+        <div class="input-box">
+            <label>LAST NAME *</label>
+            <input type="text" id="lname" required>
+        </div>
+    </div>
+
+    <div class="input-box">
+        <label>CONTACT NUMBER *</label>
+        <input type="tel" id="phone" required>
+    </div>
+
+    <button type="submit">SUBMIT FORM</button>
+
+</form>
+
+<footer class="contact-footer">
+
+    <!-- Left Side -->
+    <div class="footer-contact">
+
+        <p>55, Ana Sagar,</p>
+        <p>Ajmer 313001, Rajasthan, India</p>
+
+        <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>+91-9636965959</span>
+        </div>
+
+        <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>+91-9166866888</span>
+        </div>
+
+        <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>reservation@kitchenkingresturant.com</span>
+        </div>
+
+        <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>info@kitchenking.com</span>
+        </div>
+
+    </div>
+
+    <!-- Center Map -->
+    <div class="footer-map">
+
+        <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d45226.61971877448!2d74.61449303728592!3d26.46624363089769!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396be7a71d0b5937%3A0xb2dece2f1a2b9579!2sAnasagar%20Lake!5e0!3m2!1sen!2sin!4v1779855609491!5m2!1sen!2sin" width="500" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade""
+        width="10%" 
+        height="10" 
+        style="border:0;"
+        allowfullscreen="" 
+        loading="lazy">
+        </iframe>
+
+    </div>
+
+    <!-- Right Side -->
+    <div class="footer-social">
+
+        <h3>FOLLOW US</h3>
+
+        <div class="social-icons">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-tripadvisor"></i>
+        </div>
+
+    </div>
+
+</footer>
+<script>
+
+function openForm(){
+    document.getElementById("bookingForm").style.display = "flex";
+}
+
+function closeForm(){
+    document.getElementById("bookingForm").style.display = "none";
+}
+
+document.getElementById("bookingFormData").addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    let name = this.elements[0].value;
+    let phone = this.elements[1].value;
+    let date = this.elements[2].value;
+    let time = this.elements[3].value;
+    let guests = this.elements[4].value;
+
+    let message =
+`*New Table Reservation*
+
+👤 Name: ${name}
+📞 Phone: ${phone}
+📅 Date: ${date}
+⏰ Time: ${time}
+🍽 Guests: ${guests}`;
+
+    let whatsappNumber = "918619533469";
+
+    let url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+
+    window.open(url, "_blank");
+});
+function sendEmail(){
+
+    let name = document.querySelector('input[type="text"]').value;
+    let phone = document.querySelector('input[type="tel"]').value;
+    let date = document.querySelector('input[type="date"]').value;
+    let time = document.querySelector('input[type="time"]').value;
+    let guests = document.querySelector('input[type="number"]').value;
+
+    let subject = "New Table Reservation";
+
+    let body =
+`Name: ${name}
+Phone: ${phone}
+Date: ${date}
+Time: ${time}
+Guests: ${guests}`;
+
+     let gmailUrl =
+`https://mail.google.com/mail/?view=cm&fs=1&to=mahawarnakul093@gmail.com&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+     
+      window.open(gmailUrl, "_blank");
+
+}
+</script>
+
+</body>
+</html>
